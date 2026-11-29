@@ -1,9 +1,6 @@
 # algr.triangulos
-# Programa 2 — Área de Triângulos
+Área de Triângulos
 
-Atividade 2 da disciplina de **Álgebra Linear** — Faculdade de Computação, Instituto de Engenharia e Geociências (IEG), Universidade Federal do Oeste do Pará (UFOPA).
-
-Professor: Dr. Breno Tiago
 
 ## Descrição
 
