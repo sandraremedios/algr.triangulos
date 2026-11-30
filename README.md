@@ -81,6 +81,3 @@ Em seguida, uma janela do Matplotlib exibe os dois triângulos coloridos, com a 
 - O programa não valida as entradas: digitar algo fora do formato `x y` gera erro.
 - Pontos colineares resultam em área igual a zero.
 
-## Autor
-
-Seu nome — Faculdade de Computação, UFOPA
